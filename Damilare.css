@@ -1,0 +1,57 @@
+body {
+    background-image: url("ajibola.jpg"); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    }
+h1 {
+    background-color: lightblue;
+    text-align: center;
+}
+marquee {
+    background-color: rgba(255, 255, 255, 0);
+    font-size: x-large;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: x-large;
+    font-weight: 1000;
+}
+p {
+    font-size: 20px;
+    color: black;
+}
+.logo {
+       width: 50px;
+       height: 50px;
+       margin-right: 10px;
+}
+.logo-title {
+    text-align: center;
+    color: black;
+}
+.form-box {
+    width: 100px;
+    margin: 50px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, o.9); 
+    border-radius: 10px;
+    border: 2px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+.form-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+
+}
+footer {
+    background-color: lightblue;
+    text-align: center;
+}
+.form {
+    background: rgba(6, 64, 110, 0.3);
+    margin-right: 200px;
+    margin-left: 200px;
+    text-align: center;
+    border-radius: 10%;
+}
